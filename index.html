@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h3>Menu</h3>
+            <button class="close-sidebar" id="closeSidebar">×</button>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#" class="sidebar-item" data-action="home">
+                <span class="icon">🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="#" class="sidebar-item" data-action="dashboard">
+                <span class="icon">📊</span>
+                <span>Dashboard</span>
+            </a>
+            <a href="#" class="sidebar-item" data-action="profile">
+                <span class="icon">👤</span>
+                <span>Profile</span>
+            </a>
+            <a href="#" class="sidebar-item" data-action="settings">
+                <span class="icon">⚙️</span>
+                <span>Settings</span>
+            </a>
+            <a href="#" class="sidebar-item" data-action="notifications">
+                <span class="icon">🔔</span>
+                <span>Notifications</span>
+            </a>
+            <a href="#" class="sidebar-item" data-action="messages">
+                <span class="icon">💬</span>
+                <span>Messages</span>
+            </a>
+            <a href="#" class="sidebar-item" data-action="help">
+                <span class="icon">❓</span>
+                <span>Help</span>
+            </a>
+            <a href="#" class="sidebar-item" data-action="logout">
+                <span class="icon">🚪</span>
+                <span>Logout</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Sidebar Toggle Button -->
+    <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+
+    <!-- Main Content -->
+    <div class="container">
+        <header>
+            <h1>Welcome to My App</h1>
+        </header>
+
+        <main>
+            <section class="hero">
+                <h2>Get Started</h2>
+                <p>This is a simple web application template.</p>
+                <button id="actionBtn" class="btn-primary">Click Me</button>
+            </section>
+
+            <section class="features">
+                <h3>Features</h3>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h4>Feature 1</h4>
+                        <p>Description of feature one</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Feature 2</h4>
+                        <p>Description of feature two</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Feature 3</h4>
+                        <p>Description of feature three</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 My App. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
