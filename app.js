@@ -39,7 +39,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     function handleMenuAction(action) {
         const actionMessages = {
-            home: 'Welcome back to Home!',
+            home: 'Go to home',
             dashboard: 'Opening Dashboard...',
             profile: 'Loading your Profile...',
             settings: 'Opening Settings...',
